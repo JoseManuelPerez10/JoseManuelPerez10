@@ -22,12 +22,6 @@ Me apasiona el mundo de la informática, la tecnología y todo lo relacionado co
 - 🔐 Curioso por el mundo de la ciberseguridad.
 - 🚀 Siempre dispuesto a aprender y afrontar nuevos retos.
 
-## 🛠️ Tecnologías y herramientas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,windows,bash,html,css,python,git,github" />
-</p>
-
 ## 🎯 Mis objetivos
 
 Seguir formándome en el mundo de la informática, mejorar mis habilidades técnicas y convertirme en un gran profesional del sector IT.
